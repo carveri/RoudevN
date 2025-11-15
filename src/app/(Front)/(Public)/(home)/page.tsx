@@ -86,7 +86,7 @@ const page = async() => {
             Dashboard para gestionar los Units Economics de tu empresa
           </h1>
           <h2 className=" text-gray-700 w-3/4 mx-auto text-sm">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia nam nesciunt quibusdam rerum dolorem blanditiis inventore libero possimus voluptatum veniam in voluptatem provident nulla cumque, alias nemo! Incidunt, accusantium sunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia nam nesciunt quibusdam rerum dolorem blanditiis inventore libero possimus voluptatum veniam in voluptatem provident nulla cumque, alias nemo! Incidunt, accusantium sunt?
+            Lorem xsdsd ipsum dolor sit amet consectetur adipisicing elit. Mollitia nam nesciunt quibusdam rerum dolorem blanditiis inventore libero possimus voluptatum veniam in voluptatem provident nulla cumque, alias nemo! Incidunt, accusantium sunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia nam nesciunt quibusdam rerum dolorem blanditiis inventore libero possimus voluptatum veniam in voluptatem provident nulla cumque, alias nemo! Incidunt, accusantium sunt?
           </h2>
           <button className="bg-blue-500 cursor-pointer text-white w-full h-12 rounded mt-4 font-bold hover:bg-blue-700 transition duration-300">
             Prueba Gratis por 30 dias
